@@ -75,7 +75,7 @@ image::site-type-toggle.png[Screenshot of the site type toggle]
 . Choose the site you want to add a Kubernetes cluster to. Select the action menu for the site then **Add cluster**.
 
 . In the Sites page, select the action menu for a site then *Add vCenter*.
-. Ensure the *Site* is correct. Choose the *Console agent* from the dropdown menu. 
+. Ensure the *Site* is correct. For NetApp Console choose the *Console agent* from the dropdown menu. 
 . Add the *vCenter IP address*, *Port* number, *vCenter username*, and *vCenter password*. 
 +
 * For Google Cloud VMware Engine, choose the *Project*, *Zone*, *Private cloud, and *Subnet* from the dropdown menus. 

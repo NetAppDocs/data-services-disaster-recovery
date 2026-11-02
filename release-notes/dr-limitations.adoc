@@ -25,7 +25,7 @@ Sometimes, the NetApp Console does not discover Amazon FSx for NetApp ONTAP clus
 
 If you need to remove the ONTAP FSx cluster from NetApp Disaster Recovery, complete the following steps: 
 
-. In the NetApp Console agent, use the connectivity options from your cloud provider, connect to the Linux VM that the Console agent runs on, restart the "occm" service using the `docker restart occm` command.
+. For NetApp Console deployments, in the NetApp Console agent, use the connectivity options from your cloud provider, connect to the Linux VM that the Console agent runs on, restart the "occm" service using the `docker restart occm` command.
 
 Refer to https://docs.netapp.com/us-en/console-setup-admin/task-managing-connectors.html#connect-to-the-linux-vm[Manage existing Console agents^].           
 
