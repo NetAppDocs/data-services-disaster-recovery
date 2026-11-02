@@ -102,6 +102,9 @@ To use Disaster Recovery with Amazon Elastic VMware Service (EVS), see the link:
 
 === Create the NetApp Console agent
 
+[IMPORTANT]
+For NetApp Console local, no Console agent is required. 
+
 The Console agent is a software component that enables the Console to communicate with your ONTAP storage and VMware vCenter clusters or Kubernetes clusters. It is required for Disaster Recovery to function properly. The agent resides in your private network (either an on-premises data center or a cloud VPC) and communicates with your ONTAP storage instances and any additional server and application components. For Disaster Recovery, this is access to your managed vCenter clusters or Kubernetes clusters. 
 
 A Console agent must be set up in the NetApp Console. When you use the agent, it will include the appropriate capabilities for the Disaster Recovery service.

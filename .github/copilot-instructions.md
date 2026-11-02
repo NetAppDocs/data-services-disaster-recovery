@@ -26,14 +26,17 @@ NetApp Disaster Recovery is a cloud-based service in the NetApp Console that pro
   - Do not shorten the name in front matter (`keywords` and `summary`).
   - Generic lowercase "disaster recovery" (the concept, not the product) is not the product name. Leave it as is.
   - Do not apply these product name rules to files in the `_include`, `_whatsnew`, or `redirect` directories.
+- *NetApp Console* - the parent control plane that Disaster Recovery uses. The full version of Disaster Recovery is available for NetApp Console. Use the "NetApp Console" when first introducing the term; subsequently, use only the Console, unless the topic also references "NetApp Console local."
+- *NetApp Console local* - a version of the NetApp Console that users deploy on their own infrastructure. Review dr-limitations.adoc for a list of differences for NetApp Console local deployment. Use the full "NetApp Console local" name when referring to this product.
 - *Resource group* is the logical unit of protection (VMs, datastores, or Kubernetes resources) and is the object assigned to a replication plan.
 - *Replication plan* defines source/target mappings, schedule, retention, recovery mappings, and operations such as replicate, failover, and failback.
 - *SnapMirror* is the replication transport; protection is volume/LUN based even when users select VMs or datastores in the UI.
 - *Test failover* creates temporary recovery artifacts (including FlexClone-backed datastores) to validate recovery without disrupting production workloads.
 - *Subnet mapping* preserves host bits and remaps network portions during failover IP reassignment.
-* *Console agent* - NetApp component that ensures connectivity between on-premises storage systems and NetApp data services in the cloud.
+* *Console agent* - NetApp component that ensures connectivity between on-premises storage systems and NetApp data services in the cloud. A Console agent isn't required for NetApp Console local. 
 * *Storage VM* - an isolated, logical file/storage server running inside a NetApp ONTAP cluster that serves data to clients. Use "storage VM" in the first instance with the abbreviation (SVM). Subsequent uses can include SVM. Do not use vServer. 
 * *Resource* - This is not a technical term but should be used as a generic reference when referring to data resources such as datastores, VMs, or Kubernetes. Use only for references that span workload types (that is, Kubernetes and VMware)
+* *Licenses* - Disaster Recovery supports two license types: bring-your-own license (BYOL) and pay-as-you-go (PAYGO). BYOL licenses are purchased directly through NetApp; PAYGO licenses are available through hyperscaler marketplaces. Only use the acronyms in a topic after the full name has been introduced.
 
 ## Typical user workflows
 

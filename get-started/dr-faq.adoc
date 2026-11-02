@@ -107,6 +107,9 @@ A Console agent is a software component that enables the NetApp Console to commu
 
 For on-premises to on-premises disaster recovery, install the on-premises Console agent in the disaster recovery site. For on-premises to AWS, install the Console agent for AWS in your AWS VPC. Both the source and destination vCenter clusters or Kubernetes clusters should use the same Console agent. Disaster Recovery works only with the standard mode agent deployment.
 
+[NOTE]
+No Console agent is required for NetApp Console local deployments. 
+
 .What does a Kubernetes cluster need before it can be protected?
 
 Each Kubernetes cluster must have NetApp Trident installed, an ONTAP backend and storage class configured, and the volume snapshot CRDs and controller installed. Applications must use persistent volumes provisioned through the Trident storage class. When you add a Kubernetes cluster as a site, Disaster Recovery guides you through installing and registering Trident Protect on that cluster. See link:task-kubernetes-requirements.html[Kubernetes cluster requirements for Disaster Recovery] for step-by-step commands and verification checks.

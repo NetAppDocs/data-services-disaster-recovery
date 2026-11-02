@@ -28,13 +28,13 @@ image:../use/evs-console-architecture.png[Diagram showing components of the Disa
 
 == NetApp Console
  
-Disaster Recovery is accessible through the NetApp Console.
+Disaster Recovery is accessible through the NetApp Console and the NetApp Console local. 
  
 The NetApp Console provides centralized management of NetApp storage and data services across on-premises and cloud environments at enterprise grade. The Console is required to access and use NetApp data services. As a management interface, it enables you to manage many storage resources from one interface. Console administrators can control access to storage and services for all systems within the enterprise.
  
 You don't need a license or subscription to start using NetApp Console and you only incur charges when you need to deploy Console agents in your cloud to ensure connectivity to your storage systems or NetApp data services. However, some NetApp data services accessible from the Console are licensed or subscription-based.
  
-Learn more about the https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html[NetApp Console].
+Learn more about the https://docs.netapp.com/us-en/console-setup-admin/concept-overview.html[NetApp Console^] and link:https://docs.netapp.com/us-en/console-local/concept-netapp-console-local.html[NetApp Console local^].
 
 == Benefits of using Disaster Recovery
 
@@ -79,9 +79,9 @@ You can use the following license types:
 
 * Sign up for a 30-day free trial.
 * Purchase a pay-as-you-go (PAYGO) subscription with the Amazon Web Services (AWS) Marketplace, Azure Marketplace, or Google Cloud Marketplace. This license enables you to purchase a fixed protected capacity license without any long-term commitment.
-* Bring your own license (BYOL), which is a NetApp License File (NLF) that you obtain from your NetApp Sales Rep. You can use the license serial number to get the BYOL activated in the NetApp Console.
+* Bring your own license (BYOL), which is a NetApp License File (NLF) that you obtain from your NetApp Sales Rep. You can use the license serial number to get the BYOL activated in the NetApp Console. For NetApp Console local, you must use a BYOL license. 
 
-Licenses for all NetApp data services are managed through subscriptions in the NetApp Console. After you set up your BYOL, you can see an active license for the service in the Console.
+Licenses for all NetApp data services are managed through subscriptions in the NetApp Console or NetApp Console local. After you set up your BYOL, you can see an active license for the service in the Console.
 
 Disaster Recovery is licensed based on the amount of data hosted on protected ONTAP volumes. The service determines which volumes should be considered for licensing purposes by mapping protected VMs to their vCenter datastores. Each datastore is hosted on an ONTAP volume or LUN. The used capacity reported by ONTAP for that volume or LUN is used for licensing determinations. Licensing is computed the same way for Kubernetes workloads. 
 
@@ -122,8 +122,13 @@ For Kubernetes workloads, Disaster Recovery uses Trident Protect to protect appl
 Disaster Recovery uses the following components:
 
 * *NetApp Console*: The user interface for managing your disaster recovery plans. You can use the NetApp Console to create and manage replication plans, resource groups, and failover operations across your on-premises and cloud environments.
++
+*NetApp Console local*: Disaster Recovery is also available with NetApp Console local, which runs in your own infrastructure, for on-premises to on-premises disaster recovery configurations.
 
 * *Console agent*: A lightweight software component that runs in your cloud-hosted network or your on-premises VMware environment. It communicates with the NetApp Console and manages the replication of data between your on-premises environment and the disaster recovery site. The Console agent is installed on a virtual machine in your VMware environment. For Kubernetes workloads, the Console agent communicates with your Kubernetes clusters in the same way.
++
+[NOTE]
+No Console agent is required for Disaster Recovery with NetApp Console local. 
 
 * *ONTAP storage clusters*: The ONTAP storage clusters are the primary storage systems that host your VMware and Kubernetes workloads. The ONTAP storage clusters provide the underlying storage infrastructure for your disaster recovery plans. Disaster Recovery uses ONTAP storage APIs to manage ONTAP storage clusters such as on-premises arrays, and cloud-based solutions, such as Amazon FSx for NetApp ONTAP. 
 
@@ -154,12 +159,12 @@ After Disaster Recovery creates and initializes all relationships, at each sched
 == Supported protection targets and datastore types
 
 *Datastore types supported* 
+
 Disaster Recovery supports the following datastore types:
 
 * NFS datastores hosted on ONTAP FlexVol volumes residing on ONTAP clusters. 
 * VMware vSphere virtual machine file system (VMFS) datastores using the iSCSI or FC protocol
-
-For Kubernetes workloads, Disaster Recovery protects persistent volumes provisioned through NetApp Trident on ONTAP storage.
+* For Kubernetes workloads, Disaster Recovery protects persistent volumes provisioned through NetApp Trident on ONTAP storage.
 
 *Protection targets supported* 
 
@@ -171,10 +176,12 @@ For Kubernetes workloads, Disaster Recovery protects persistent volumes provisio
 * Kubernetes clusters running Trident-managed ONTAP storage (protected using Trident Protect)
 
 == Terms that might help you with Disaster Recovery
+
 You might benefit by understanding some terminology related to disaster recovery.
 
-* *Datastore*: A VMware vCenter data container, which uses a file system to hold VMDK files. Typical datastore types are NFS, VMFS, vSAN or vVol. Disaster Recovery supports NFS and VMFS datastores. Each VMware datastore is hosted on a single ONTAP volume or LUN. Disaster Recovery supports NFS and VMFS datastores hosted on FlexVol volumes residing on ONTAP clusters.
+* *AppVault*: For Kubernetes workloads, a cloud storage target where Trident Protect saves Kubernetes protection data.
 
+* *Datastore*: A VMware vCenter data container, which uses a file system to hold VMDK files. Typical datastore types are NFS, VMFS, vSAN or vVol. Disaster Recovery supports NFS and VMFS datastores. Each VMware datastore is hosted on a single ONTAP volume or LUN. Disaster Recovery supports NFS and VMFS datastores hosted on FlexVol volumes residing on ONTAP clusters.
 
 * *Replication plan*: A set of rules about how often backups occur and how to handle failover events. Plans are assigned to one or more resource groups. 
 
@@ -185,7 +192,5 @@ You might benefit by understanding some terminology related to disaster recovery
 * *Resource group*: A logical container that enables you to manage multiple VMs, datastores, or Kubernetes resources as a single unit. A VM can be in only one resource group at a time. You can create a resource group for each application or workload that you want to protect.
 
 * *Site*: A logical container typically associated with a physical datacenter or cloud location hosting one or more vCenter clusters or Kubernetes clusters and ONTAP storage.
-
-* *AppVault*: For Kubernetes workloads, a cloud storage target where Trident Protect saves Kubernetes protection data.
 
 * *Trident Protect*: The NetApp software that Disaster Recovery uses to protect Kubernetes applications.
