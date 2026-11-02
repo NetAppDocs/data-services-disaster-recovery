@@ -27,6 +27,7 @@ NetApp Disaster Recovery is a cloud-based service in the NetApp Console that pro
   - Generic lowercase "disaster recovery" (the concept, not the product) is not the product name. Leave it as is.
   - Do not apply these product name rules to files in the `_include`, `_whatsnew`, or `redirect` directories.
 - *NetApp Console* - the parent control plane that Disaster Recovery uses. The full version of Disaster Recovery is available for NetApp Console. Use the "NetApp Console" when first introducing the term; subsequently, use only the Console, unless the topic also references "NetApp Console local."
+<!-- fleet -->
 - *NetApp Console local* - a version of the NetApp Console that users deploy on their own infrastructure. Review dr-limitations.adoc for a list of differences for NetApp Console local deployment. Use the full "NetApp Console local" name when referring to this product.
 - *Resource group* is the logical unit of protection (VMs, datastores, or Kubernetes resources) and is the object assigned to a replication plan.
 - *Replication plan* defines source/target mappings, schedule, retention, recovery mappings, and operations such as replicate, failover, and failback.

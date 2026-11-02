@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar
 permalink: get-started/dr-intro.html
-keywords: how netapp disaster recovery works, what is disaster recovery, bluexp, vmware, vcenter, draas, replicate, failover, failback, fail over, fail back, vmware cloud, netapp intelligent services, kubernetes, trident protect, openshift
+keywords: how netapp disaster recovery works, what is disaster recovery, bluexp, vmware, vcenter, draas, replicate, failover, failback, fail over, fail back, vmware cloud, netapp intelligent services, kubernetes, trident protect, openshift, netapp console, netapp console local
 summary: Disaster recovery to the cloud is a resilient and cost-effective way of protecting workloads against site outages and data corruption events. With NetApp Disaster Recovery, you can replicate your on-premises VMware and Kubernetes workloads running ONTAP storage to a disaster recovery site. VMware workloads can be replicated to a VMware software-defined data center in a public cloud using NetApp cloud storage or to another on-premises VMware environment with ONTAP storage.
 
 ---

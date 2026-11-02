@@ -100,14 +100,11 @@ To configure a VMware Cloud environment on AWS, follow the steps in https://docs
 
 You can use Disaster Recovery to protect VMware VMs hosted on one or more vCenter clusters by replicating VM datastores to another vCenter cluster either in the same private datacenter or to a remote private or collocated datacenter. For on-premises to on-premises situations in NetApp Console, install the Console agent at one of the physical sites. 
 
-Alternately, you can use Disaster Recovery with NetApp Console local
-
 Disaster Recovery supports site-to-site replication using Ethernet and TCP/IP. Ensure that adequate bandwidth is available to support data change rates on the production site VMs so that all changes can be replicated to the disaster recovery site within the Recovery Point Objective (RPO) time frame.
-
 
 === Get ready for on-premises-to-on-premises protection
 
-Ensure that the following requirements are met before you set up Disaster Recovery for on-premises-to-on-premises protection:
+Ensure that the following requirements are met before you set up Disaster Recovery for on-premises-to-on-premises protection in NetApp Console or NetApp Console local:
 
 * ONTAP storage
 ** Ensure that you have ONTAP credentials.

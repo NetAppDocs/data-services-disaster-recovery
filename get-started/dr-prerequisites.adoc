@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar
 permalink: get-started/dr-prerequisites.html
-keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect
+keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect, netapp console local
 summary: Before using NetApp Disaster Recovery, ensure your environment meets the ONTAP storage, VMware vCenter cluster or Kubernetes cluster, and NetApp Console requirements. 
 ---
 
@@ -12,6 +12,8 @@ summary: Before using NetApp Disaster Recovery, ensure your environment meets th
 
 [.lead]
 Validate storage, vCenter or Kubernetes cluster, and Console prerequisites before setup so workloads are ready for replication and recovery.
+
+Note that for NetApp Console local, only on-premises to on-premises recovery is supported. 
 
 == Software versions
 
