@@ -3,12 +3,5 @@
 NetApp Disaster Recovery is now supported with NetApp Console local. NetApp Console local runs in your own infrastructure, so your team controls deployment, connectivity, and daily operations.
 
 With NetApp Console local, you can run on-premises to on-premises disaster recovery without needing to deploy a Console agent. 
-// kubernetes only
 
 To get started with NetApp Console local, see link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html[install NetApp Console local^].
-
-Supported infrastructure: Only supports on-prem to on-prem protection, no cloud support.
-No separate Console agent. There is no connector/agent to deploy in NCL, the executor runs in-cluster.
-Licensing: BYOL only.
-Email notifications are disabled in NCL.
-Hosting: runs inside the customer’s private on-prem Kubernetes cluster (NetApp Console Local).
