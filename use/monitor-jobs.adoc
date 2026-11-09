@@ -14,7 +14,7 @@ Monitor NetApp Disaster Recovery jobs to view their history, status, and details
 
 == About job monitoring
 
-If you rerun a failed, canceled, or timed-out discovery, resync, compliance, protection, replication plan, or backup retention job, Disaster Recovery registers the rerun as a new job and records the user who initiated it, so you can see who performed each action. Reruns of failback, failover, and migration operations are listed under the original job, and the user who initiated the rerun isn't listed.
+If you rerun a failed, canceled, or timed-out discovery, resync, compliance, protection, replication plan, or backup retention job, Disaster Recovery registers the rerun as a new job. For requests that haven't been redacted, the job identifies the user who initiated the rerun, so you can see who performed the action. Reruns of failback, failover, and migration operations are listed under the original job, and the user who initiated the rerun isn't listed.
 
 == View jobs 
 
