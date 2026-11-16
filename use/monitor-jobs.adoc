@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar
 permalink: use/monitor-jobs.html
-keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp
+keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor
 summary: Monitor jobs in NetApp Disaster Recovery to view their history, audit user operations, and track potentially problematic or timed-out operations. 
 ---
 = Monitor NetApp Disaster Recovery jobs
