@@ -1,7 +1,5 @@
-=== NetApp Console local support
+=== Job monitoring enhancement when rerunning jobs
 
-NetApp Disaster Recovery is now supported with NetApp Console local. NetApp Console local runs in your own infrastructure, so your team controls deployment, connectivity, and daily operations.
+If you rerun certain failed, canceled, or timed-out operations, NetApp Disaster Recovery now registers these operations as new jobs and identifies the user who initiated the action. Previously, Disaster Recovery listed new jobs under the initial job. This enhancement creates a more visible audit trail for jobs in Disaster Recovery as long as the request hasn't been redacted. It applies only to discovery, resync, compliance, protection, replication plan, and backup retention jobs. Rerun failback, failover, and migration operations aren't listed as new jobs. Only the latest job in a rerun chain qualifies, and at most one rerun can be queued behind a running one.
 
-With NetApp Console local, you can run on-premises to on-premises disaster recovery without needing to deploy a Console agent. 
-
-To get started with NetApp Console local, see link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html[install NetApp Console local^].
+For more information, see link:https://docs.netapp.com/us-en/data-services-disaster-recovery/use/monitor-jobs.html[Monitor jobs in Disaster Recovery^].
