@@ -13,7 +13,6 @@ summary: NetApp Disaster Recovery is a cloud-based disaster recovery service tha
 Learn what's new in NetApp Disaster Recovery.
 
 == 30 November 2026
-
 include::../_whatsnew/2026-11-30.adoc[]
 
 == 09 November 2026
