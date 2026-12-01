@@ -12,7 +12,7 @@ summary: Before you can create a disaster recovery plan, you need to add a prima
 [.lead]
 Before you create a disaster recovery plan, add the sites you want to protect in NetApp Disaster Recovery. A site is a collection of vCenter servers or Kubernetes clusters, either on premises or in the cloud. Add both the production site and the disaster recovery site so Disaster Recovery can coordinate the resources used for recovery.
 
-TIP: Ensure that both the source and destination use the same NetApp Console agent. 
+TIP: For NetApp Console, ensure that both the source and destination use the same NetApp Console agent. 
 
 include::../_include/iam-dr-admin.adoc[]
 
@@ -75,7 +75,7 @@ image::site-type-toggle.png[Screenshot of the site type toggle]
 . Choose the site you want to add a Kubernetes cluster to. Select the action menu for the site then **Add cluster**.
 
 . In the Sites page, select the action menu for a site then *Add vCenter*.
-. Ensure the *Site* is correct. Choose the *Console agent* from the dropdown menu. 
+. Ensure the *Site* is correct. For NetApp Console choose the *Console agent* from the dropdown menu. 
 . Add the *vCenter IP address*, *Port* number, *vCenter username*, and *vCenter password*. 
 +
 * For Google Cloud VMware Engine, choose the *Project*, *Zone*, *Private cloud, and *Subnet* from the dropdown menus. 

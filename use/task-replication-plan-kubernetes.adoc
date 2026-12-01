@@ -88,7 +88,8 @@ To view the storage class, run the CLI command `kubectl get pvc -n <namespace>` 
 +
 When setting snapshot frequency, you must choose a frequency of at least every five minutes.
 . Select *Add AppVault* to create the AppVault where protection data will be saved. You can also link:task-appvault.html[manage AppVaults] from the Settings page.
-.. Enter a *Name* and select the *Console agent* the AppVault should be connected to.
+.. Enter a *Name* for the AppVault.
+.. For NetApp Console deployments, select the *Console agent* the AppVault should be connected to.
 .. Select the cloud *Provider* to host the AppVault.
 .. Based on the provider selection, Disaster Recovery populates existing configured cloud subscriptions.
 +

@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar
 permalink: release-notes/dr-limitations.html
-keywords: disaster recovery, bluexp
+keywords: disaster recovery, bluexp, netapp console local, discovery, issues
 summary: Known limitations identify platforms, devices, or functions that are not supported by this release of the service, or that do not interoperate correctly with it.
 ---
 
@@ -25,7 +25,7 @@ Sometimes, the NetApp Console does not discover Amazon FSx for NetApp ONTAP clus
 
 If you need to remove the ONTAP FSx cluster from NetApp Disaster Recovery, complete the following steps: 
 
-. In the NetApp Console agent, use the connectivity options from your cloud provider, connect to the Linux VM that the Console agent runs on, restart the "occm" service using the `docker restart occm` command.
+. For NetApp Console deployments, in the NetApp Console agent, use the connectivity options from your cloud provider, connect to the Linux VM that the Console agent runs on, restart the "occm" service using the `docker restart occm` command.
 
 Refer to https://docs.netapp.com/us-en/console-setup-admin/task-managing-connectors.html#connect-to-the-linux-vm[Manage existing Console agents^].           
 
@@ -41,3 +41,9 @@ This rediscovers the datastore, its virtual machines, and its destination relati
 
 * After running a failover test, you have to wait at least 52 hours to delete the clone volume. You must delete the volume manually. After 52 hours, you can test failover again. 
 * If any part of the mount operation fails, failover will not succeed and the jobs will time out. It takes up to three days for Google to look into the issue, during which all datastore-related operations on the vCenter are blocked. 
+
+== Limitations with NetApp Console local
+
+* Email notifications aren't supported in NetApp Console local deployments. 
+* Only on-premises to on-premises disaster recovery is supported.
+* You must use a bring-your-own-license (BYOL) for NetApp Console local.

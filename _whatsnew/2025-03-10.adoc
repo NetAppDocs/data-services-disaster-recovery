@@ -18,5 +18,5 @@ For more information about general proxy set up in the NetApp Console, see https
 
 You can stop the free trial at any time or you can wait until it expires. 
 
-See https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial[End the free trial].
+See https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial[End the free trial].
 
