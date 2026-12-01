@@ -42,6 +42,8 @@ Disaster Recovery supports the following protection targets:
 * On-premises, NFS-based VMware environment with ONTAP storage, or an on-premises FC/iSCSI VMFS environment
 * VMware Cloud (VMC) on AWS with Amazon FSx for NetApp ONTAP
 
+For NetApp Console, Disaster Recovery supports on-premises and cloud configurations. For NetApp Console local, Disaster Recovery only supports on-premises to on-premises configurations. 
+
 
 .What datastore types are supported by Disaster Recovery?
 
@@ -49,18 +51,18 @@ For VMware workloads, Disaster Recovery supports the following datastore types:
 
 * NFS datastores hosted on ONTAP FlexVol volumes residing on ONTAP clusters
 * VMware vSphere virtual machine file system (VMFS) datastores using the iSCSI or FC protocol
-
-For Kubernetes workloads, Disaster Recovery protects persistent volumes provisioned through NetApp Trident on ONTAP storage.
+* For Kubernetes workloads, Disaster Recovery protects persistent volumes provisioned through NetApp Trident on ONTAP storage.
 
 == Licensing and cost
 
 .What licensing options are available for Disaster Recovery?
 
-Disaster Recovery offers the following licensing options:
+Disaster Recovery supports two license options:
 
-* A 30-day free trial (no capacity limits are enforced during the trial)
-* A pay-as-you-go (PAYGO) subscription with Amazon Web Services (AWS) Marketplace, Azure Marketplace, or Google Cloud Marketplace
-* Bring your own license (BYOL), which is a NetApp License File (NLF) that you obtain from your NetApp sales representative and activate using the license serial number in the NetApp Console
+* A pay-as-you-go (PAYGO) subscription from a hyperscaler marketplace, which is only available for NetApp Console deployments. 
+* Bring your own license (BYOL), which is a NetApp License File (NLF) that you obtain from your NetApp sales representative and activate using the license serial number in the NetApp Console. BYOL licenses are required for NetApp Console local deployments. They are also available for NetApp Console deployments. 
+
+Disaster Recovery additionally offers a 30-day free trial. No capacity limits are enforced during the trial.
 
 Disaster Recovery charges are based on the used capacity of datastores on the source site when there is at least one VM or Kubernetes resource that has a replication plan.
 
@@ -78,13 +80,15 @@ You can purchase a license or subscribe at any time and won't be charged until t
 
 .What infrastructure topologies does Disaster Recovery support?
 
-Disaster Recovery supports the following topologies:
+Disaster Recovery in NetApp Console deployments supports the following topologies:
 
-* Hybrid cloud DR that replicates an on-premises VMware plus ONTAP datacenter to an AWS DR infrastructure based on VMware Cloud on AWS or Amazon Elastic VMware Service (EVS) and Amazon FSx for NetApp ONTAP
-* Private cloud DR that replicates an on-premises VMware plus ONTAP vCenter to another on-premises VMware plus ONTAP vCenter
-* Cloud DR that replicates an AWS DR infrastructure based on VMware Cloud on AWS or EVS to another AWS-based DR infrastructure using FSx for NetApp ONTAP
-* Hybrid cloud DR that replicates an on-premises VMware plus ONTAP datacenter to a Google Cloud DR infrastructure based on Google Cloud VMware Engine and Google Cloud NetApp Volumes
-* Kubernetes-to-Kubernetes DR between clusters using Trident-managed ONTAP storage
+* Hybrid cloud disaster recovery that replicates an on-premises VMware plus ONTAP datacenter to an AWS DR infrastructure based on VMware Cloud on AWS or Amazon Elastic VMware Service (EVS) and Amazon FSx for NetApp ONTAP
+* Private cloud disaster recovery that replicates an on-premises VMware plus ONTAP vCenter to another on-premises VMware plus ONTAP vCenter
+* Cloud disaster recovery that replicates an AWS DR infrastructure based on VMware Cloud on AWS or EVS to another AWS-based DR infrastructure using FSx for NetApp ONTAP
+* Hybrid cloud disaster recovery that replicates an on-premises VMware plus ONTAP datacenter to a Google Cloud DR infrastructure based on Google Cloud VMware Engine and Google Cloud NetApp Volumes
+* Kubernetes-to-Kubernetes disaster between clusters using Trident-managed ONTAP storage
+
+For NetApp Console local, Disaster Recovery only supports on-premises to on-premises disaster recovery. 
 
 == Prerequisites and setup
 
@@ -106,6 +110,9 @@ For the full list, see link:dr-prerequisites.html[Disaster Recovery prerequisite
 A Console agent is a software component that enables the NetApp Console to communicate with your ONTAP storage and VMware vCenter clusters or Kubernetes clusters. It's required for Disaster Recovery to function properly. The agent resides in your private network (either an on-premises data center or a cloud VPC) and communicates with your ONTAP storage instances and vCenter clusters or Kubernetes clusters.
 
 For on-premises to on-premises disaster recovery, install the on-premises Console agent in the disaster recovery site. For on-premises to AWS, install the Console agent for AWS in your AWS VPC. Both the source and destination vCenter clusters or Kubernetes clusters should use the same Console agent. Disaster Recovery works only with the standard mode agent deployment.
+
+[NOTE]
+No Console agent is required for NetApp Console local deployments. 
 
 .What does a Kubernetes cluster need before it can be protected?
 

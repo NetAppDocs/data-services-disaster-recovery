@@ -43,6 +43,7 @@ AWS supports deploying solutions in one or more Availability Zones (AZs) within 
 *BEST PRACTICE*: For AWS disaster recovery site configuration, NetApp recommends using single-AZ deployments for both VMware Cloud and AWS FSx for ONTAP instances. Because AWS is being used for disaster recovery, there is no advantage to introducing multiple Availability Zones. Multi-AZ deployments can increase cost and complexity. 
 
 === On-premises to AWS 
+
 AWS provides the following methods to connect private datacenters to the AWS cloud. Each solution has its benefits and cost considerations. 
 
 * *AWS Direct Connect*: This is an AWS cloud interconnect located in the same geographic area as your private datacenter and provided by an AWS partner. This solution provides a secure, private connection between your local datacenter and the AWS cloud without the need for a public internet connection. This is the most direct and efficient connection method offered by AWS. 
@@ -54,6 +55,7 @@ AWS provides the following methods to connect private datacenters to the AWS clo
 *BEST PRACTICE*: For AWS disaster recovery site configuration, NetApp recommends using AWS Direct Connect. This solution provides the highest performance and security for enterprise applications. If it is not available, a high-performance public ISP connection along with a VPN should be used. Ensure that the ISP offers commercial QoS service levels to ensure adequate network performance. 
 
 === VPC-to-VPC interconnections 
+
 AWS offers the following types of VPC-to-VPC interconnections. Each solution has its benefits and cost considerations.
 
 * *VPC Peering*: This is a private connection between two VPCs. It is the most direct and efficient connection method offered by AWS. VPC peering can be used to connect VPCs in the same or different AWS regions. 
@@ -96,16 +98,13 @@ To configure a VMware Cloud environment on AWS, follow the steps in https://docs
 
 == Private cloud 
 
-You can use Disaster Recovery to protect VMware VMs hosted on one or more vCenter clusters by replicating VM datastores to another vCenter cluster either in the same private datacenter or to a remote private or collocated datacenter.
-
-For on-premises to on-premises situations, install the Console agent at one of the physical sites. 
+You can use Disaster Recovery to protect VMware VMs hosted on one or more vCenter clusters by replicating VM datastores to another vCenter cluster either in the same private datacenter or to a remote private or collocated datacenter. For on-premises to on-premises situations in NetApp Console, install the Console agent at one of the physical sites. 
 
 Disaster Recovery supports site-to-site replication using Ethernet and TCP/IP. Ensure that adequate bandwidth is available to support data change rates on the production site VMs so that all changes can be replicated to the disaster recovery site within the Recovery Point Objective (RPO) time frame.
 
-
 === Get ready for on-premises-to-on-premises protection
 
-Ensure that the following requirements are met before you set up Disaster Recovery for on-premises-to-on-premises protection:
+Ensure that the following requirements are met before you set up Disaster Recovery for on-premises-to-on-premises protection in NetApp Console or NetApp Console local:
 
 * ONTAP storage
 ** Ensure that you have ONTAP credentials.
@@ -126,4 +125,3 @@ When a proxy is configured, Disaster Recovery attempts to communicate directly w
 Disaster Recovery proxy implementation requires port 443 communication between the Console agent and any vCenter Servers and ONTAP arrays using an HTTPS protocol. The Disaster Recovery agent within the Console agent communicates directly with VMware vSphere, the vCenter Server, or ONTAP when performing actions.
  
 For more information about general proxy set up in the NetApp Console, see https://docs.netapp.com/us-en/console-setup-admin/task-configuring-proxy.html[Configure the Console agent to use a proxy server^].
-

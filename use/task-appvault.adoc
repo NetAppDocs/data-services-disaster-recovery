@@ -21,7 +21,8 @@ You can add an AppVault when you link:task-replication-plan-kubernetes.html[crea
 .Steps
 . In Disaster Recovery, select *Settings* from the sidebar.
 . In the AppVault card, select *+ Add AppVault*. 
-. Enter a *Name* and select the *Console agent* the AppVault should be connected to. 
+. Enter a *Name* for the AppVault.
+. For NetApp Console deployments, select the *Console agent* the AppVault should be connected to. For NetApp Console local, no Console agent is required.
 . Select the cloud *Provider* for hosting the *AppVault*. 
 . Based on the provider selection, Disaster Recovery populates existing configured cloud subscriptions.
 +
