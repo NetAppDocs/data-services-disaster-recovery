@@ -100,7 +100,8 @@ The failover process involves the following operations. The operations that refe
 * Unquiesce any supported database applications in VMs indicated as "application consistent." 
 * If source vCenter and ONTAP clusters are still active, create a reverse-direction SnapMirror relationship to replicate any changes while in failover state back to the original source site. The SnapMirror relationship is reversed from target to source virtual machine. 
 
-
+[NOTE]
+For VMware workloads, the source VM's media access control (MAC) address persists on failover and failback. 
 
 TIP: For VMware workloads, after the failover starts, you can see the recovered VMs in the vCenter of the disaster recovery site (VMs, networks, and datastores). By default, the VMs are recovered to the Workload folder.
 
