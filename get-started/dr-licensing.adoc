@@ -72,6 +72,7 @@ For details, see link:../use/sites-add.html[Add sites].
 
 The trial automatically expires after 30 days, however you can elect to end it early. Expand the instructions to learn how. 
 
+[[end-the-free-trial]]
 .End a trial
 [%collapsible]
 ====
